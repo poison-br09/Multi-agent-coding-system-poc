@@ -1,0 +1,61 @@
+{
+  "run_id": "poc-evidence-sample-run",
+  "objective": "Ship a working, tested login flow backed by a real user schema",
+  "status": "completed",
+  "tasks": [
+    {
+      "task_id": "task_744510083c594d20a5e3",
+      "work_item_id": "wi_schema",
+      "capability": "database_engineering",
+      "status": "completed",
+      "retry_count": 0,
+      "handoff_count": 0,
+      "result_summary": "users table created"
+    },
+    {
+      "task_id": "task_4bbff694542340a1953d",
+      "work_item_id": "wi_login",
+      "capability": "backend_engineering",
+      "status": "completed",
+      "retry_count": 0,
+      "handoff_count": 0,
+      "result_summary": "login endpoint implemented"
+    },
+    {
+      "task_id": "task_220022ed8c764854ad5b",
+      "work_item_id": "wi_tests",
+      "capability": "test_engineering",
+      "status": "completed",
+      "retry_count": 0,
+      "handoff_count": 0,
+      "result_summary": "tests pass"
+    }
+  ],
+  "artifact_manifest": [
+    {
+      "artifact_id": "artifact_05e6483283af403cb474",
+      "kind": "source_file",
+      "path": "schema.sql"
+    },
+    {
+      "artifact_id": "artifact_11d427443d824dd5b5a6",
+      "kind": "source_file",
+      "path": "login.py"
+    },
+    {
+      "artifact_id": "artifact_7235d8a0be114c32aad2",
+      "kind": "source_file",
+      "path": "test_login.py"
+    }
+  ],
+  "handoffs": [],
+  "unresolved_items": [],
+  "iteration_count": 3,
+  "token_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "model_calls": 0,
+    "tool_calls": 0
+  }
+}

@@ -1,0 +1,10 @@
+aovenv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/*
+!runs/.gitkeep
+logs/*.log*
+.env
+*venv
+*claude

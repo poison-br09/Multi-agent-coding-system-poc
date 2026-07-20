@@ -1,0 +1,29 @@
+[
+  {
+    "task_id": "task_744510083c594d20a5e3",
+    "work_item_id": "wi_schema",
+    "capability": "database_engineering",
+    "status": "completed",
+    "retry_count": 0,
+    "handoff_count": 0,
+    "result_summary": "users table created"
+  },
+  {
+    "task_id": "task_4bbff694542340a1953d",
+    "work_item_id": "wi_login",
+    "capability": "backend_engineering",
+    "status": "completed",
+    "retry_count": 0,
+    "handoff_count": 0,
+    "result_summary": "login endpoint implemented"
+  },
+  {
+    "task_id": "task_220022ed8c764854ad5b",
+    "work_item_id": "wi_tests",
+    "capability": "test_engineering",
+    "status": "completed",
+    "retry_count": 0,
+    "handoff_count": 0,
+    "result_summary": "tests pass"
+  }
+]

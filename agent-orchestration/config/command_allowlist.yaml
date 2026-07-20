@@ -1,0 +1,13 @@
+# Command allowlist (handoff doc §12): only these executables may be
+# invoked by the tool runtime's execute_command action. Edit this file to
+# add or remove allowed commands -- no code change required. The allowlist
+# is the actual safety boundary (commands always run as an argv list, never
+# through a shell -- see tools/exec_tool.py).
+allowed_commands:
+  - pytest
+  - python
+  - python3
+  - npm
+  - node
+  - npx
+  - git

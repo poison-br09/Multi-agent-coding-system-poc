@@ -1,0 +1,17 @@
+[
+  {
+    "artifact_id": "artifact_05e6483283af403cb474",
+    "kind": "source_file",
+    "path": "schema.sql"
+  },
+  {
+    "artifact_id": "artifact_11d427443d824dd5b5a6",
+    "kind": "source_file",
+    "path": "login.py"
+  },
+  {
+    "artifact_id": "artifact_7235d8a0be114c32aad2",
+    "kind": "source_file",
+    "path": "test_login.py"
+  }
+]
